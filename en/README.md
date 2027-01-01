@@ -40,7 +40,7 @@
 
 ---
 
-## 4. Comparison of 8 Agentic Coding Tools *(Reviewed: Dec 2026)*
+## 4. Comparison of 9 Agentic Coding Tools *(Reviewed: Dec 2026)*
 
 | Tool | Primary Surfaces | Free Quota | Notable Free Models | VPN Needed (Iran) |
 | :--- | :--- | :--- | :--- | :---: |
@@ -52,6 +52,7 @@
 | **DeepSeek Harness** | Web / Desktop / CLI / SDK | Free software · Cheap paid API | BYOK / `Model-Agnostic` | Easier access |
 | **Grok Build (Cursor)** | Desktop IDE / `grok` TUI | Limited (undisclosed cap) · Plus `$8` | Grok 4.7 / 4.6 / 4.5, Composer 2.5 | Yes *(strict sanctions)* |
 | **GitHub Copilot** | VS Code / JetBrains / CLI | 2,000 completions/mo + limited credits | `Auto` routing only *(no manual pick)* | `OFAC` blocked *(incl. Student)* |
+| **Qwen Code** | CLI (Terminal / npm) | Free OAuth shut down (Apr 2026) | `Qwen3-Coder` *(BYOK / Ollama)* | Local: No / Cloud: Yes |
 
 > The practical Persian coding & explanation test was run on **Freebuff (`3/3`)**.
 

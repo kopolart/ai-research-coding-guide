@@ -24,7 +24,7 @@
 
 ### 5 Rule Sets (`rules/`)
 1. [`01-workflow-and-planning.md`](../rules/01-workflow-and-planning.md) — Read first, plan before big tasks, ask on ambiguity, minimal scope
-2. [`02-code-quality-and-architecture.md`](../rules/02-code-quality-and-architecture.md) — Repo style, simplest sufficient design, reuse, explicit validation
+2. [`02-code-quality-and-architecture.md`](../rules/02-code-quality-and-architecture.md) — Repo style, simplest sufficient design, reuse, explicit validation, **UTF-8 file encoding**
 3. [`03-security-and-safety.md`](../rules/03-security-and-safety.md) — Zero secrets, permission before installs/deletes/DB changes, raw-data protection
 4. [`04-verification-and-honesty.md`](../rules/04-verification-and-honesty.md) — Run tests, fix root causes, never fabricate numbers, disclose risks
 5. [`05-ml-scientific-rigor.md`](../rules/05-ml-scientific-rigor.md) — Deduplicate before split, lock `Test` (`SHA-256`), `Pipeline`, `pos_label` check

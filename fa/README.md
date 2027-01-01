@@ -24,7 +24,7 @@
 
 ### ۵ مجموعه قوانین (`rules/`)
 1. [`01-workflow-and-planning.md`](../rules/01-workflow-and-planning.md) — خواندن کد قبل از تغییر، پلن قبل از کار بزرگ، سؤال در ابهام، محدوده حداقلی
-2. [`02-code-quality-and-architecture.md`](../rules/02-code-quality-and-architecture.md) — سبک پروژه، ساده‌ترین راه‌حل، استفاده مجدد، اعتبارسنجی ورودی
+2. [`02-code-quality-and-architecture.md`](../rules/02-code-quality-and-architecture.md) — سبک پروژه، ساده‌ترین راه‌حل، استفاده مجدد، اعتبارسنجی ورودی، **ذخیره‌سازی `UTF-8`**
 3. [`03-security-and-safety.md`](../rules/03-security-and-safety.md) — نبود رمز/API Key، ممنوعیت نصب/حذف/تغییر دیتابیس بدون اجازه، حفاظت داده
 4. [`04-verification-and-honesty.md`](../rules/04-verification-and-honesty.md) — اجرای تست، رفع ریشه خطا، عدم جعل عدد، گزارش صادقانه ریسک‌ها
 5. [`05-ml-scientific-rigor.md`](../rules/05-ml-scientific-rigor.md) — حذف تکراری پیش از Split، قفل `Test` با `SHA-256`، `Pipeline` و بررسی `pos_label`
@@ -51,7 +51,12 @@
 | **FreeAI** | Web / Desktop / API | حالت `Auto` بدون سقف سفت | Beam Contributor (پویا) | معمولاً بله | `[?/3]` |
 | **DeepSeek Harness** | Web / Desktop / CLI / SDK | نرم‌افزار رایگان · API پولی ارزان | با کلید خودتان (`Model-Agnostic`) | کم‌دردسرتر | `[?/3]` |
 
-## ۵. کاهش نیاز سخت‌افزاری: `Ollama` آفلاین و `Google Colab`
+## ۵. نکته مهم ذخیره‌سازی `UTF-8` (برای جلوگیری از به‌هم‌ریختن فارسی)
+- تمام فایل‌های کد (`.py`، `.yaml`، `.json`، `.csv` و `.md`) را حتماً با **UTF-8** (بدون BOM برای کد) ذخیره کنید.
+- در پایتون هنگام خواندن و نوشتن فایل‌ها همیشه `encoding="utf-8"` بنویسید تا روی ویندوز و لینوکس خروجی یکسان باشد.
+- در ویندوز اگر در ترمینال فارسی به‌هم ریخت: `PYTHONUTF8=1` یا `chcp 65001` را فعال کنید و در `VS Code` گوشه پایین سمت راست رمزگذاری را روی `UTF-8` بگذارید.
+
+## ۶. کاهش نیاز سخت‌افزاری: `Ollama` آفلاین و `Google Colab`
 - **آفلاین و خصوصی (`Ollama`):** بدون نیاز به VPN و اینترنت (`http://localhost:11434`).
 - **اتصال به `Google Colab`:** افزونه رسمی `Google Colab` برای `VS Code` نیاز GPU پروژه‌های کوچک/متوسط را به‌طور جدی کاهش می‌دهد (`T4 ~15GB`)، **اما نیاز را کامل حذف نمی‌کند** (تایم‌اوت ~۹۰ دقیقه، سقف ۱۲ ساعت، حافظه موقت، نیاز به VPN و نامناسب برای داده محرمانه).
 

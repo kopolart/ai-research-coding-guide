@@ -11,6 +11,7 @@
 - ساده‌ترین راه‌حل کافی را انتخاب کن. (Choose the simplest sufficient solution.)
 - قبل از نوشتن کد جدید، کد قابل استفادهٔ مجدد را پیدا کن. (Reuse existing code before writing new code.)
 - خطاها را مدیریت کن و ورودی‌ها را اعتبارسنجی کن. (Handle errors and validate inputs.)
+- تمام فایل‌های کد و متن (به‌ویژه فارسی) را با **UTF-8** ذخیره کن و هنگام خواندن/نوشتن فایل صراحتاً `encoding="utf-8"` بده. (Save all files as UTF-8 and pass `encoding="utf-8"` in file I/O.)
 
 ## امنیت / Security
 - رمز و کلید API را داخل کد ننویس. (Never hardcode secrets or API keys.)

@@ -12,5 +12,6 @@ Invoke this skill at the end of any coding project built for a Persian-speaking 
 3. **راهنمای گام‌به‌گام اجرا:** Exact copy-paste commands for running the project and tests in `VS Code` or terminal (including fallback commands such as `python -m unittest` if `pytest` isn't installed).
 4. **چطور خروجی‌ها را بخوانیم و تحلیل کنیم؟** Point the user to each saved JSON/CSV/PNG file and explain what a good vs. concerning result looks like.
 5. **چطور کد را تغییر دهیم؟** Give 3–4 concrete modification recipes (e.g., changing hyperparameters in `config.yaml`, swapping the dataset, or plugging in another classifier like `RandomForest`).
-6. **خطاهای رایج و عیب‌یابی سریع:** List common issues (missing packages, network/OpenML errors, low memory) with crisp fixes.
-7. **راستی‌آزمایی نهایی:** Confirm every filename, path, metric, and command in the guide matches the actual codebase exactly.
+6. **خطاهای رایج و عیب‌یابی سریع:** List common issues (missing packages, network/OpenML errors, low memory, garbled Persian text from non-UTF-8 encoding) with crisp fixes.
+7. **رعایت رمزگذاری `UTF-8`:** Ensure all saved `.py`, `.md`, `.yaml`, `.json`, and `.csv` files use **UTF-8** (without BOM for code), pass `encoding="utf-8"` explicitly in Python file I/O, and remind Windows users to enable UTF-8 in `VS Code` / terminal (`chcp 65001` or `PYTHONUTF8=1`) so Persian characters never corrupt.
+8. **راستی‌آزمایی نهایی:** Confirm every filename, path, metric, and command in the guide matches the actual codebase exactly.

@@ -42,16 +42,18 @@
 
 ## 4. Comparison of 8 Agentic Coding Tools *(Reviewed: Dec 2026)*
 
-| Tool | Primary Surfaces | Free Quota | Notable Free Models | VPN Needed (Iran) | Persian (`/3`) |
-| :--- | :--- | :--- | :--- | :---: | :---: |
-| **Freebuff** | CLI / Desktop / Web / Mobile | ~25–100 daily + Fallback | DeepSeek Flash, GLM Flash, Solar Mini | Yes *(lower quota)* | **`3/3`** |
-| **Kilo Code** | VS Code / JetBrains / CLI | ~200 req/hr/IP · Unlimited local | `kilo-auto/free` + Ollama | Cloud: Yes / Local: No | — |
-| **Kiro** | Standalone IDE (AWS) / CLI | 50 credits/month | Claude Sonnet/Haiku + open-weight | Yes *(stable)* | — |
-| **OpenCode** | CLI (TUI) / Desktop | Rotating daily + Unlimited local | Big Pickle, Nemotron + Ollama | Cloud: Yes / Local: No | — |
-| **FreeAI** | Web / Desktop / API | `Auto` mode, no hard daily cap | Beam Contributor (dynamic) | Usually Yes | — |
-| **DeepSeek Harness** | Web / Desktop / CLI / SDK | Free software · Cheap paid API | BYOK / `Model-Agnostic` | Easier access | — |
-| **Grok Build (Cursor)** | Desktop IDE / `grok` TUI | Limited (undisclosed cap) · Plus `$8` | Grok 4.7 / 4.6 / 4.5, Composer 2.5 | Yes *(strict sanctions)* | — |
-| **GitHub Copilot** | VS Code / JetBrains / CLI | 2,000 completions/mo + limited credits | `Auto` routing only *(no manual pick)* | `OFAC` blocked *(incl. Student)* | — |
+| Tool | Primary Surfaces | Free Quota | Notable Free Models | VPN Needed (Iran) |
+| :--- | :--- | :--- | :--- | :---: |
+| **Freebuff** | CLI / Desktop / Web / Mobile | ~25–100 daily + Fallback | DeepSeek Flash, GLM Flash, Solar Mini | Yes *(lower quota)* |
+| **Kilo Code** | VS Code / JetBrains / CLI | ~200 req/hr/IP · Unlimited local | `kilo-auto/free` + Ollama | Cloud: Yes / Local: No |
+| **Kiro** | Standalone IDE (AWS) / CLI | 50 credits/month | Claude Sonnet/Haiku + open-weight | Yes *(stable)* |
+| **OpenCode** | CLI (TUI) / Desktop | Rotating daily + Unlimited local | Big Pickle, Nemotron + Ollama | Cloud: Yes / Local: No |
+| **FreeAI** | Web / Desktop / API | `Auto` mode, no hard daily cap | Beam Contributor (dynamic) | Usually Yes |
+| **DeepSeek Harness** | Web / Desktop / CLI / SDK | Free software · Cheap paid API | BYOK / `Model-Agnostic` | Easier access |
+| **Grok Build (Cursor)** | Desktop IDE / `grok` TUI | Limited (undisclosed cap) · Plus `$8` | Grok 4.7 / 4.6 / 4.5, Composer 2.5 | Yes *(strict sanctions)* |
+| **GitHub Copilot** | VS Code / JetBrains / CLI | 2,000 completions/mo + limited credits | `Auto` routing only *(no manual pick)* | `OFAC` blocked *(incl. Student)* |
+
+> The practical Persian coding & explanation test was run on **Freebuff (`3/3`)**.
 
 ## 5. Reducing Hardware Constraints: `Ollama` & `Google Colab`
 - **Private & offline (`Ollama`):** Runs 100% locally (`http://localhost:11434`) with zero VPN or data leakage.

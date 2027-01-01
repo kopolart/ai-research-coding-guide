@@ -40,16 +40,17 @@
 
 ---
 
-## ۴. مقایسه ۶ ابزار ایجنتی کدنویسی *(تاریخ بررسی: دی ۱۴۰۵)*
+## ۴. مقایسه ۷ ابزار ایجنتی کدنویسی *(تاریخ بررسی: دی ۱۴۰۵)*
 
 | ابزار | بستر اصلی | سهمیه رایگان | مدل‌های شاخص رایگان | VPN در ایران | فارسی (از ۳) |
 | :--- | :--- | :--- | :--- | :---: | :---: |
 | **Freebuff** | CLI / Desktop / Web / Mobile | ~۲۵–۱۰۰ روزانه + Fallback | DeepSeek Flash, GLM Flash, Solar Mini | بله *(سهمیه کمتر)* | **`3/3`** |
-| **Kilo Code** | VS Code / JetBrains / CLI | ~۲۰۰/ساعت/IP · لوکال نامحدود | `kilo-auto/free` + Ollama | ابری: بله / لوکال: خیر | `[?/3]` |
-| **Kiro** | IDE (AWS) / CLI | ۵۰ اعتبار/ماه | Claude Sonnet/Haiku + وزن‌باز | بله *(پایدار)* | `[?/3]` |
-| **OpenCode** | CLI (TUI) / Desktop | چرخشی روزانه · لوکال نامحدود | Big Pickle, Nemotron + Ollama | ابری: بله / لوکال: خیر | `[?/3]` |
-| **FreeAI** | Web / Desktop / API | حالت `Auto` بدون سقف سفت | Beam Contributor (پویا) | معمولاً بله | `[?/3]` |
-| **DeepSeek Harness** | Web / Desktop / CLI / SDK | نرم‌افزار رایگان · API پولی ارزان | با کلید خودتان (`Model-Agnostic`) | کم‌دردسرتر | `[?/3]` |
+| **Kilo Code** | VS Code / JetBrains / CLI | ~۲۰۰/ساعت/IP · لوکال نامحدود | `kilo-auto/free` + Ollama | ابری: بله / لوکال: خیر | — |
+| **Kiro** | IDE (AWS) / CLI | ۵۰ اعتبار/ماه | Claude Sonnet/Haiku + وزن‌باز | بله *(پایدار)* | — |
+| **OpenCode** | CLI (TUI) / Desktop | چرخشی روزانه · لوکال نامحدود | Big Pickle, Nemotron + Ollama | ابری: بله / لوکال: خیر | — |
+| **FreeAI** | Web / Desktop / API | حالت `Auto` بدون سقف سفت | Beam Contributor (پویا) | معمولاً بله | — |
+| **DeepSeek Harness** | Web / Desktop / CLI / SDK | نرم‌افزار رایگان · API پولی ارزان | با کلید خودتان (`Model-Agnostic`) | کم‌دردسرتر | — |
+| **Grok Build (Cursor)** | Desktop IDE / `grok` TUI | محدود (عددی اعلام نشده) · Plus `$8` | Grok 4.7 / 4.6 / 4.5, Composer 2.5 | بله *(تحریم شدید)* | — |
 
 ## ۵. نکته مهم ذخیره‌سازی `UTF-8` (برای جلوگیری از به‌هم‌ریختن فارسی)
 - تمام فایل‌های کد (`.py`، `.yaml`، `.json`، `.csv` و `.md`) را حتماً با **UTF-8** (بدون BOM برای کد) ذخیره کنید.

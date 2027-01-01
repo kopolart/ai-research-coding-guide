@@ -7,7 +7,7 @@
 [![Skills](https://img.shields.io/badge/Reusable%20Skills-7%20Skills-065F46.svg)](skills/)
 
 **Bilingual Reference Hub (English & Persian / فارسی و انگلیسی)**  
-*Plan Engineering · 5 Professional Coding Rule Sets · 7 Practical Skills · 6 Free Coding Agents · Offline Setup*
+*Plan Engineering · 5 Professional Coding Rule Sets · 7 Practical Skills · 7 Free Coding Agents · Offline Setup*
 
 [**🇮🇷 نسخه فارسی (Persian Guide)**](fa/README.md) &nbsp; | &nbsp; [**🇬🇧 English Guide**](en/README.md) &nbsp; | &nbsp; [**📏 Rules (`rules/`)**](rules/) &nbsp; | &nbsp; [**⚡ Skills (`skills/`)**](skills/)
 
@@ -58,7 +58,7 @@ ai-research-coding-guide/
 | # | File | Scope |
 | :-: | :--- | :--- |
 | 1 | [`01-workflow-and-planning.md`](rules/01-workflow-and-planning.md) | Read first · Plan before big edits · Ask on ambiguity · Minimal scope |
-| 2 | [`02-code-quality-and-architecture.md`](rules/02-code-quality-and-architecture.md) | Clean style · Simplest sufficient solution · Reuse · Input validation |
+| 2 | [`02-code-quality-and-architecture.md`](rules/02-code-quality-and-architecture.md) | Clean style · Simplest sufficient solution · Reuse · Input validation · **UTF-8 encoding** |
 | 3 | [`03-security-and-safety.md`](rules/03-security-and-safety.md) | Zero secrets · Explicit permission for installs/deletes/DB · Raw-data safety |
 | 4 | [`04-verification-and-honesty.md`](rules/04-verification-and-honesty.md) | Run builds/tests · Root-cause fixes · Never fabricate · Disclose risks |
 | 5 | [`05-ml-scientific-rigor.md`](rules/05-ml-scientific-rigor.md) | Deduplicate before split · Locked Test (`SHA-256`) · `Pipeline` · `pos_label` |
@@ -81,7 +81,8 @@ ai-research-coding-guide/
 
 ## Related Repositories
 - **Completed Practical Experiments (Code, 300 DPI Figures, Tests & Logs):** https://github.com/kopolart/ml-research-agent-experiments
-- **Academic Paper Writing Rules & 8 Skills (English):** https://github.com/kopolart/academic-paper-writing-skills
+- **ML & Deep Learning Agent Kit (`6` Rules, `4` Phased Plans & `10` Skills — English):** https://github.com/kopolart/ml-dl-research-agent-kit
+- **Academic Paper Writing Kit (`5` Rules, `12` Skills & Peer-Review Plan — English):** https://github.com/kopolart/academic-paper-writing-skills
 
 > **Warning:** Free tiers and model quotas change frequently (last reviewed December 2026 / دی ۱۴۰۵). Always keep your knowledge and fallback tools up to date.
 

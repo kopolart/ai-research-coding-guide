@@ -40,7 +40,7 @@
 
 ---
 
-## 4. Comparison of 7 Agentic Coding Tools *(Reviewed: Dec 2026)*
+## 4. Comparison of 8 Agentic Coding Tools *(Reviewed: Dec 2026)*
 
 | Tool | Primary Surfaces | Free Quota | Notable Free Models | VPN Needed (Iran) | Persian (`/3`) |
 | :--- | :--- | :--- | :--- | :---: | :---: |
@@ -51,6 +51,7 @@
 | **FreeAI** | Web / Desktop / API | `Auto` mode, no hard daily cap | Beam Contributor (dynamic) | Usually Yes | — |
 | **DeepSeek Harness** | Web / Desktop / CLI / SDK | Free software · Cheap paid API | BYOK / `Model-Agnostic` | Easier access | — |
 | **Grok Build (Cursor)** | Desktop IDE / `grok` TUI | Limited (undisclosed cap) · Plus `$8` | Grok 4.7 / 4.6 / 4.5, Composer 2.5 | Yes *(strict sanctions)* | — |
+| **GitHub Copilot** | VS Code / JetBrains / CLI | 2,000 completions/mo + limited credits | `Auto` routing only *(no manual pick)* | `OFAC` blocked *(incl. Student)* | — |
 
 ## 5. Reducing Hardware Constraints: `Ollama` & `Google Colab`
 - **Private & offline (`Ollama`):** Runs 100% locally (`http://localhost:11434`) with zero VPN or data leakage.

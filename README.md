@@ -7,7 +7,7 @@
 [![Skills](https://img.shields.io/badge/Reusable%20Skills-7%20Skills-065F46.svg)](skills/)
 
 **Bilingual Reference Hub (English & Persian / فارسی و انگلیسی)**  
-*Plan Engineering · 5 Professional Coding Rule Sets · 7 Practical Skills · 7 Free Coding Agents · Offline Setup*
+*Plan Engineering · 5 Professional Coding Rule Sets · 7 Practical Skills · 8 Free Coding Agents · Offline Setup*
 
 [**🇮🇷 نسخه فارسی (Persian Guide)**](fa/README.md) &nbsp; | &nbsp; [**🇬🇧 English Guide**](en/README.md) &nbsp; | &nbsp; [**📏 Rules (`rules/`)**](rules/) &nbsp; | &nbsp; [**⚡ Skills (`skills/`)**](skills/)
 
